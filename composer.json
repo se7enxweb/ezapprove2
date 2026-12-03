@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/ezapprove2",
+    "description": "Exponential extension providing enhanced collaboration approval solutions and features. Great for smart organizations and developers!",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/ezapprove2",
+    "authors": [
+        {
+            "name": "eab-dev",
+            "homepage": "https://github.com/eab-dev",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/ezapprove2/issues",
+        "source": "https://github.com/se7enxweb/ezapprove2"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "ezapprove2",
+        "exponential-extension-name": "ezapprove2",
+        "ezpublish-legacy-extension-name": "ezapprove2"
+    }
+}

@@ -22,3 +22,5 @@ Installation and Usage
 ----------------------
 
 See [INSTALL.txt](INSTALL.txt) for more information.
+
+**Official status:** Officially Approved for Exponential 6.

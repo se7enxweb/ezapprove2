@@ -43,6 +43,7 @@ class eZApprove2Info
     {
         return array( 'Name' => '<a href="http://projects.ez.no/ezapprove2">eZ Approve 2</a>',
                       'Version' => '0.8.0',
+                      'Official status' => 'Approved',
                       'Copyright' => 'Copyright (C) 2006-2008 eZ Systems AS',
                       'License' => 'GNU General Public License v2.0' );
     }
